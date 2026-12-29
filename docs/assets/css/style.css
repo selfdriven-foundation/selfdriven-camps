@@ -451,6 +451,7 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 /* A content page that opens with a hero */
 .crumb+.hero{margin-top:30px}
 .prose>blockquote:first-child{margin-top:0}
+.prose>h2:first-child{margin-top:0;padding-top:0;border-top:0}
 
 /* Section links at the end of a heading group */
 .scope-head .text-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:15px;text-decoration:underline;text-decoration-color:var(--orange)}
@@ -465,6 +466,7 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 .prose .gates{list-style:none;padding:0;margin:26px 0 30px}
 .prose .gates li{margin:0}
 .prose .gates .stage{border:1px solid var(--line);border-radius:7px;padding:16px 20px}
+.prose .gates .stage+.stage{margin-top:12px}
 .prose .gates .stage strong{display:block;font-family:var(--font-display);font-size:1.15rem;font-weight:600;letter-spacing:-.02em;line-height:1.3}
 .prose .gates .stage span{color:var(--muted);font-size:15px}
 .prose .gates .gate{position:relative;margin:0 0 0 26px;padding:16px 0 16px 30px;border-left:2px solid var(--line);font-size:15px;line-height:1.5}
@@ -496,8 +498,23 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 .land-block.yards{background:#4a4254}
 .land-block.access{background:#6d6478}
 
+/* Dated history: the year on the left, what happened on the right */
+.prose .years{list-style:none;padding:0;margin:26px 0 30px;border-bottom:1px solid var(--line)}
+.prose .years li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;margin:0;padding:20px 0;border-top:1px solid var(--line)}
+.years b{font-family:var(--font-display);font-size:1.3rem;font-weight:600;letter-spacing:-.03em;line-height:1.25;color:var(--orange)}
+.prose .years h3{margin:0 0 6px;font-size:1.2rem;line-height:1.35}
+.prose .years p{margin:0;font-size:16px;color:var(--muted)}
+
+/* Phone numbers stay on one line */
+.prose a[href^="tel:"]{white-space:nowrap}
+
+/* Trap yard drawing: lines from each part to its label */
+.leader{fill:none;stroke:#ffffff;stroke-width:1.5;stroke-dasharray:2 4;opacity:.4}
+
 /* Keep the row name on one line where there is room */
 @media(min-width:761px){
+	.prose table.num th:not(:first-child),.prose table.num td:not(:first-child){text-align:right}
+	.prose table.num tr:last-child td{font-weight:600}
 	.prose table.cards td:first-child{white-space:nowrap}
 }
 @media(max-width:1100px){
@@ -519,6 +536,8 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 	.logo img.logo-camp{height:38px}
 	.day-wrap{margin-top:60px}
 	.day-wrap .section-heading{margin-bottom:34px}
+	.prose .years li{grid-template-columns:minmax(0,1fr);gap:4px}
+	.prose table.num td:not(:first-child){display:flex;justify-content:space-between;gap:16px}
 	/* Wide tables read as labelled cards on a phone */
 	.prose table.cards,.prose table.cards tbody{display:block;width:auto}
 	.prose table.cards thead{display:none}

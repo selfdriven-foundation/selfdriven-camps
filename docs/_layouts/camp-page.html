@@ -23,7 +23,7 @@
 	<main class="main-content" id="main">
 {% comment %} A page can open with a full-width hero: put it before a page marker comment, and the text after it {% endcomment %}
 {% assign parts = content | split: "<!--page-->" %}
-		<p class="crumb"><a href="/">selfdriven Camp</a>{% if page.crumb %} / {{ page.crumb }}{% endif %}</p>
+		<p class="crumb"><a href="/">selfdriven Camp</a>{% if page.parent_url %} / <a href="{{ page.parent_url }}">{{ page.parent_title }}</a>{% endif %}{% if page.crumb %} / {{ page.crumb }}{% endif %}</p>
 {% if parts.size > 1 %}
 		{{ parts[0] }}
 {% endif %}
@@ -31,7 +31,7 @@
 			<article class="prose">
 {{ parts | last }}
 				<nav class="page-nav" aria-label="Page navigation">
-					<a href="/">&larr; selfdriven Camp</a>
+					{% if page.parent_url %}<a href="{{ page.parent_url }}">&larr; {{ page.parent_title }}</a>{% else %}<a href="/">&larr; selfdriven Camp</a>{% endif %}
 					{% if page.next_url %}<a href="{{ page.next_url }}">{{ page.next_title }} &rarr;</a>{% endif %}
 				</nav>
 			</article>

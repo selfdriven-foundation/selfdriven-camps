@@ -11,6 +11,8 @@ A framework for camps where people do real work beside people who are good at it
 - [Home](https://{{ site.domain }}/)
 - [The camps framework](https://{{ site.domain }}/framework): five tests, 8 Areas of Focus, participant path, daily rhythm, roles, gates, measures, one-page brief
 - [The first camp](https://{{ site.domain }}/first-camp): brumbies and stockmen in Victoria, Australia, in planning
+- [Brumbies](https://{{ site.domain }}/first-camp/brumbies): history of the brumbies in Victoria and how they are caught
+- [Equine therapy](https://{{ site.domain }}/first-camp/equine-therapy): what it is, what the research shows, and why the camp is not therapy
 
 ## Rules for agents working with a camp
 
