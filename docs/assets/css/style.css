@@ -448,9 +448,9 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 .day-stop p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
 .day-stop .scope-num{line-height:1.5;min-height:3em}
 
-/* Status line for a camp that is not running yet */
-.status{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;border:1px solid var(--line);border-radius:6px;padding:7px 13px;margin:0 0 20px}
-.status::before{content:"";width:9px;height:9px;border-radius:50%;border:2px solid var(--orange)}
+/* A content page that opens with a hero */
+.crumb+.hero{margin-top:30px}
+.prose>blockquote:first-child{margin-top:0}
 
 /* Section links at the end of a heading group */
 .scope-head .text-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:15px;text-decoration:underline;text-decoration-color:var(--orange)}

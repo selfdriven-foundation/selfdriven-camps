@@ -8,14 +8,14 @@ A framework for camps where people do real work beside people who are good at it
 
 ## Pages
 
-- [Home](https://selfdriven.camp/)
-- [The camps framework](https://selfdriven.camp/framework): five tests, 8 Areas of Focus, participant path, daily rhythm, roles, gates, measures, one-page brief
-- [Brumby camp, Victoria](https://selfdriven.camp/brumby-camp): the first camp, in planning
+- [Home](https://{{ site.domain }}/)
+- [The camps framework](https://{{ site.domain }}/framework): five tests, 8 Areas of Focus, participant path, daily rhythm, roles, gates, measures, one-page brief
+- [The first camp](https://{{ site.domain }}/first-camp): brumbies and stockmen in Victoria, Australia, in planning
 
 ## Rules for agents working with a camp
 
 - May: draft rosters, log daily checks, track permits and renewals, compile the weekly eight-area report, flag gaps.
-- May not: accept or refuse a participant, judge someone's wellbeing, message anyone under 18, or clear a person or animal for the next step.
+- May not: accept or refuse a participant, judge someone's wellbeing, message anyone under 18, or clear a person, or anything in the camp's care, for the next step.
 - Act under one named human conductor, with limited scope and an expiry date.
 
 ## Related

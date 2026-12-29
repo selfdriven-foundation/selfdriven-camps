@@ -2,6 +2,8 @@ title: "selfdriven Camp"
 description: "A framework for camps where people do real work beside people who are good at it, until they can set their own direction."
 context: "camp"
 repo: "selfdriven-camps"
+# The address shown in the footer, breadcrumbs and agent files. Keep it the same as CNAME.
+domain: "camps.selfdriven.foundation"
 baseurl: ""
 url: ""
 

@@ -21,12 +21,17 @@
 {% include camp-header.html %}
 
 	<main class="main-content" id="main">
+{% comment %} A page can open with a full-width hero: put it before a page marker comment, and the text after it {% endcomment %}
+{% assign parts = content | split: "<!--page-->" %}
+		<p class="crumb"><a href="/">selfdriven Camp</a>{% if page.crumb %} / {{ page.crumb }}{% endif %}</p>
+{% if parts.size > 1 %}
+		{{ parts[0] }}
+{% endif %}
 		<div class="page-grid{% if page.toc == false %} no-toc{% endif %}">
 			<article class="prose">
-				<p class="crumb"><a href="/">selfdriven.camp</a>{% if page.crumb %} / {{ page.crumb }}{% endif %}</p>
-{{ content }}
+{{ parts | last }}
 				<nav class="page-nav" aria-label="Page navigation">
-					<a href="/">&larr; selfdriven.camp</a>
+					<a href="/">&larr; selfdriven Camp</a>
 					{% if page.next_url %}<a href="{{ page.next_url }}">{{ page.next_title }} &rarr;</a>{% endif %}
 				</nav>
 			</article>
