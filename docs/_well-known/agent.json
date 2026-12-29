@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /.well-known/agent.json
+---
+{
+  "name": "selfdriven Camp",
+  "description": "The framework for running a selfdriven camp, and the plan for the first one: brumbies and stockmen in Victoria, Australia.",
+  "url": "https://selfdriven.camp",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "selfdriven Foundation",
+    "url": "https://selfdriven.foundation"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [],
+  "documentationUrl": "https://selfdriven.camp/.well-known/SKILL.md",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain", "text/markdown"]
+}

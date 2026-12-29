@@ -1,0 +1,21 @@
+title: "selfdriven Camp"
+description: "A framework for camps where people do real work beside people who are good at it, until they can set their own direction."
+context: "camp"
+repo: "selfdriven-camps"
+baseurl: ""
+url: ""
+
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: camp-page
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Files in _well-known carry their own permalink, so they publish at /.well-known/
+include:
+  - _well-known

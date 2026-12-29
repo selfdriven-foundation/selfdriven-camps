@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /.well-known/SKILL.md
+---
+# selfdriven Camp
+
+A framework for camps where people do real work beside people who are good at it, until they can set their own direction.
+
+## Pages
+
+- [Home](https://selfdriven.camp/)
+- [The camps framework](https://selfdriven.camp/framework): five tests, 8 Areas of Focus, participant path, daily rhythm, roles, gates, measures, one-page brief
+- [Brumby camp, Victoria](https://selfdriven.camp/brumby-camp): the first camp, in planning
+
+## Rules for agents working with a camp
+
+- May: draft rosters, log daily checks, track permits and renewals, compile the weekly eight-area report, flag gaps.
+- May not: accept or refuse a participant, judge someone's wellbeing, message anyone under 18, or clear a person or animal for the next step.
+- Act under one named human conductor, with limited scope and an expiry date.
+
+## Related
+
+- [8 Areas of Focus](https://www.selfdriven.institute/framework/areas-of-focus)
+- [Collaborative 5Cs](https://www.selfdriven.institute/framework/the-collaborative-5cs)
+- [selfdriven.agency](https://selfdriven.agency)
+- [selfdriven.you](https://selfdriven.you)
+- [selfdriven.id](https://selfdriven.id)
